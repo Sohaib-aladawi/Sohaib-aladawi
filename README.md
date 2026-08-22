@@ -5,13 +5,13 @@
 
 <h2 align="left">Status</h2>
 
-- 🔭 I’m currently working on **Accounting system**
+- 🔭 I’m currently working on **Website For the oldest pottery factory in oman **
 
 - 🌱 I’m currently learning **PySide6**
 
 - 👯 I’m looking to collaborate on **Web Development and Data Analysis**
 
-- 🏁 My Last Project <a href="https://yandrtrading.com/">**Y and R trading**</a>
+- 🏁 My Last Project <a href="https://aladawipottery.com/">**Aladwi Pottery**</a>
 
 - 📫 How to reach me **sohaib.aladawi@gmail.com**
 
