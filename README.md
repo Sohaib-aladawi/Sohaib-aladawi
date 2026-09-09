@@ -5,9 +5,9 @@
 
 <h2 align="left">Status</h2>
 
-- 🔭 I’m currently working on **Website For the oldest pottery factory in oman **
+- 🔭 I’m currently working on ** Website For the oldest pottery factory in Oman **
 
-- 🌱 I’m currently learning **PySide6**
+- 🌱 I’m currently learning **System Design and Architecture for AI **
 
 - 👯 I’m looking to collaborate on **Web Development and Data Analysis**
 
