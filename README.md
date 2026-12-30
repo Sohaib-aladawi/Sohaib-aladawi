@@ -1,27 +1,147 @@
-# Hi, I'm Sohaib
+<!-- ================= HEADER ================= -->
+<img width="100%" alt="Sohaib Al-Adawi, full-stack web developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:3b5bdb,100:70a5fd&height=210&section=header&text=Sohaib%20Al-Adawi&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%C2%B7%20Oman%20%F0%9F%87%B4%F0%9F%87%B2&descAlignY=57&descSize=18&animation=fadeIn" />
 
-Full-stack web developer from Oman. I build web apps with **Next.js, TypeScript and PostgreSQL**.
-Software Engineering graduate (UTAS Nizwa, January 2027), open to junior full-stack roles.
+<p align="center">
+  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=620&lines=Full-stack+web+developer;Next.js+%C2%B7+TypeScript+%C2%B7+PostgreSQL;Software+Engineering+graduate+(Jan+2027);Open+to+junior+full-stack+roles" />
+</p>
 
-## Featured work
+<p align="center">
+  <a href="https://linkedin.com/in/sohaib-aladawi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:sohaib.aladawi@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://aladawipottery.com"><img alt="Live project" src="https://img.shields.io/badge/Live_project-aladawipottery.com-B45309?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://drive.google.com/file/d/14YXKZWxmCPbQvclDvYoWJj7U9mFkEHb_/view?usp=sharing"><img alt="Resume" src="https://img.shields.io/badge/Resume-PDF-16A34A?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=sohaib-aladawi&label=Profile%20views&color=3b5bdb&style=for-the-badge" />
+</p>
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Al-Adawi Pottery](https://aladawipottery.com) | Live Arabic and English site for a family pottery workshop in Bahla: catalog, cart, customer accounts | Next.js |
-| [Vehicle Inventory System](https://github.com/Sohaib-aladawi/Inventory-Managemet-System) | Tracks stock between a warehouse and field vehicles and works out what each trip used | Next.js, TypeScript, Drizzle, PostgreSQL |
-| DeenSeek | Arabic search engine for Islamic Q&A that finds answers by meaning | Flask, Qdrant, PostgreSQL, Docker |
-| [NestJS Todo API](https://github.com/Sohaib-aladawi/nestjs-backed-api-todo-project) | REST API with JWT login and per-user todos | NestJS, TypeORM, MySQL |
-| [Advisee Management System](https://github.com/Sohaib-aladawi/AMS) | Helps university advisors pre-advise students (team lead) | Laravel, Bootstrap |
+<!-- ================= ABOUT ================= -->
+## 👋 About me
 
-## Tech I use
+```ts
+const sohaib = {
+  role:      "Full-Stack Web Developer",
+  basedIn:   "Oman 🇴🇲",
+  education: "B.Sc. Software Engineering · UTAS Nizwa (Jan 2027)",
+  favStack:  ["Next.js", "TypeScript", "PostgreSQL", "Drizzle ORM", "Tailwind CSS"],
+  learning:  "System design and architecture for AI",
+  openTo:    "Junior full-stack / software engineer roles",
+};
+```
 
-Next.js · React · TypeScript · Tailwind CSS · Node.js · NestJS · Laravel · Python (Flask) · PostgreSQL · MySQL · MongoDB · Drizzle ORM · Docker · Git
+- 🏺 My latest live project: <a href="https://aladawipottery.com"><b>Al-Adawi Pottery</b></a>, a bilingual website for a pottery workshop in Bahla
+- 🌱 Currently learning **system design and architecture for AI**
+- 👯 Happy to collaborate on **web development and data analysis**
+- 🏆 Competed in the **Oman Collegiate Programming Contest** (2023 and 2025)
+- 📫 Reach me at **sohaib.aladawi@gmail.com**
 
-## Also
+<!-- ================= PROJECTS ================= -->
+## 🚀 Featured projects
 
-- Competitive programmer: Oman Collegiate Programming Contest 2023 and 2025
-- Learning: system design and architecture for AI apps
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://aladawipottery.com">
+        <img width="100%" alt="Al-Adawi Pottery" src="https://cdn.sanity.io/images/jp6gg0p1/production/6ca0eca65259778060b72c3438e0f11bc68a0b43-4032x2268.jpg?w=854&h=480&fit=crop&auto=format" />
+      </a>
+      <h3>🏺 Al-Adawi Pottery</h3>
+      Live Arabic and English website for a pottery workshop in Bahla, with a product catalog, cart and customer accounts.
+      <br /><br />
+      <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img alt="Sanity" src="https://img.shields.io/badge/Sanity_CMS-F03E2F?style=flat-square&logo=sanity&logoColor=white" />
+      <img alt="Client project" src="https://img.shields.io/badge/Client_project-B45309?style=flat-square" />
+      <br /><br />
+      <a href="https://aladawipottery.com"><b>🌐 Visit the site</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sohaib-aladawi/Inventory-Managemet-System">
+        <img width="100%" alt="Vehicle Inventory System" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:3b5bdb&height=480&text=Vehicle%20Inventory&fontSize=72&fontColor=ffffff&fontAlignY=44&desc=Warehouse%20%E2%86%92%20Trips%20%E2%86%92%20Usage&descSize=30&descAlignY=62" />
+      </a>
+      <h3>🚚 Vehicle Inventory System</h3>
+      Tracks stock as it moves between a warehouse and field vehicles, and works out what each trip used.
+      <br /><br />
+      <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img alt="Drizzle" src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <br /><br />
+      <a href="https://github.com/Sohaib-aladawi/Inventory-Managemet-System"><b>📂 View code</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Mohad009/deenseek">
+        <img width="100%" alt="DeenSeek" src="https://capsule-render.vercel.app/api?type=rect&color=0:064e3b,100:10b981&height=480&text=DeenSeek&fontSize=80&fontColor=ffffff&fontAlignY=44&desc=Search%20Islamic%20Q%26A%20by%20meaning&descSize=30&descAlignY=62" />
+      </a>
+      <h3>🔎 DeenSeek</h3>
+      Graduation project: an Arabic search engine for Islamic questions and answers that finds results by meaning, not only by keywords.
+      <br /><br />
+      <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+      <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" />
+      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <br /><br />
+      <a href="https://github.com/Mohad009/deenseek"><b>📂 View code</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sohaib-aladawi/AMS">
+        <img width="100%" alt="Advisee Management System" src="https://capsule-render.vercel.app/api?type=rect&color=0:7f1d1d,100:f97316&height=480&text=Advisee%20Manager&fontSize=72&fontColor=ffffff&fontAlignY=44&desc=Pre-advising%20for%20university%20advisors&descSize=30&descAlignY=62" />
+      </a>
+      <h3>🎓 Advisee Management System</h3>
+      Helps university advisors pre-advise their students before registration. I led the team and built the back end.
+      <br /><br />
+      <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+      <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+      <br /><br />
+      <a href="https://github.com/Sohaib-aladawi/AMS"><b>📂 View code</b></a>
+    </td>
+  </tr>
+</table>
 
-## Contact
+### 🧪 More projects
 
-[LinkedIn](https://linkedin.com/in/sohaib-aladawi) · sohaib.aladawi@gmail.com
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| 🔐 [NestJS Todo API](https://github.com/Sohaib-aladawi/nestjs-backed-api-todo-project) | REST API with JWT login and per-user todos | NestJS · TypeORM · MySQL |
+| 💬 [Real-time Chat](https://github.com/Sohaib-aladawi/NestJs-socket) | Group chat with join and leave events | NestJS · Socket.IO |
+| 📝 [Post IT](https://github.com/Sohaib-aladawi/postitapp) | Small social app to share posts | React · Redux · Express · MongoDB |
+| 📊 [Crime Data Analysis](https://github.com/Sohaib-aladawi/mini_project_ML) | Predicts crime outcomes and maps hotspots | Python · scikit-learn · HDBSCAN |
+
+<!-- ================= STACK ================= -->
+## 🛠️ Tech stack
+
+<table>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img alt="Frontend skills" src="https://skillicons.dev/icons?i=nextjs,react,ts,js,redux,tailwind,bootstrap,html,css" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img alt="Backend skills" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel,php,flask" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b></td>
+    <td><img alt="Databases" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Data &amp; AI</b></td>
+    <td><img alt="Data and AI" src="https://skillicons.dev/icons?i=py,sklearn" />&nbsp;<img alt="pandas" height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td><img alt="Tools" src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman,figma,vscode" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Also</b></td>
+    <td><img alt="Other languages" src="https://skillicons.dev/icons?i=cpp,java,flutter" /></td>
+  </tr>
+</table>
+
+<!-- ================= STATS ================= -->
+## 📈 GitHub activity
+
+<p align="center">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=sohaib-aladawi&theme=tokyonight&hide_border=true&border_radius=10" />
+</p>
+
+<!-- ================= FOOTER ================= -->
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,50:3b5bdb,100:0f172a&height=110&section=footer" />
