@@ -95,6 +95,36 @@ const sohaib = {
       <a href="https://github.com/Sohaib-aladawi/AMS"><b>📂 View code</b></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Alyaqdhans/Riyal">
+        <img width="100%" alt="Riyal" src="https://capsule-render.vercel.app/api?type=rect&color=0:004D47,100:00897B&height=480&text=Riyal&fontSize=80&fontColor=ffffff&fontAlignY=44&desc=Bank%20SMS%20%E2%86%92%20Expense%20tracker&descSize=30&descAlignY=62" />
+      </a>
+      <h3>📱 Riyal (Android)</h3>
+      Released expense tracker for Oman that turns bank SMS into spending records, all on the phone. I made 181 commits: the full Arabic version, faster scans, backups and update alerts.
+      <br /><br />
+      <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+      <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+      <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+      <img alt="Contributor" src="https://img.shields.io/badge/Contributor-00897B?style=flat-square" />
+      <br /><br />
+      <a href="https://github.com/Alyaqdhans/Riyal"><b>📂 View code</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Alyaqdhans/FlutterBlogs">
+        <img width="100%" alt="Flutter Blogs" src="https://capsule-render.vercel.app/api?type=rect&color=0:02569B,100:13B9FD&height=480&text=Flutter%20Blogs&fontSize=72&fontColor=ffffff&fontAlignY=44&desc=Markdown%20posts%20and%20favorites&descSize=30&descAlignY=62" />
+      </a>
+      <h3>📝 Flutter Blogs</h3>
+      Course project: a blog app with Markdown posts, favorites and sign-in. I built the search page with filters.
+      <br /><br />
+      <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+      <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
+      <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+      <img alt="Contributor" src="https://img.shields.io/badge/Contributor-02569B?style=flat-square" />
+      <br /><br />
+      <a href="https://github.com/Alyaqdhans/FlutterBlogs"><b>📂 View code</b></a>
+    </td>
+  </tr>
 </table>
 
 ### 🧪 More projects
@@ -131,8 +161,12 @@ const sohaib = {
     <td><img alt="Tools" src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman,figma,vscode" /></td>
   </tr>
   <tr>
+    <td align="center"><b>Mobile</b></td>
+    <td><img alt="Mobile" src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,firebase" /></td>
+  </tr>
+  <tr>
     <td align="center"><b>Also</b></td>
-    <td><img alt="Other languages" src="https://skillicons.dev/icons?i=cpp,java,flutter" /></td>
+    <td><img alt="Other languages" src="https://skillicons.dev/icons?i=cpp,java" /></td>
   </tr>
 </table>
 
