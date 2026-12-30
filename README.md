@@ -1,5 +1,5 @@
 <!-- ================= HEADER ================= -->
-<img width="100%" alt="Sohaib Al-Adawi, full-stack web developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:3b5bdb,100:70a5fd&height=210&section=header&text=Sohaib%20Al-Adawi&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%C2%B7%20Oman%20%F0%9F%87%B4%F0%9F%87%B2&descAlignY=57&descSize=18&animation=fadeIn" />
+<img width="100%" alt="Sohaib Al-Adawi, full-stack web developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:3b5bdb,100:70a5fd&height=210&section=header&text=Sohaib%20Al-Adawi&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%C2%B7%20Oman%20%F0%9F%87%B4%F0%9F%87%B2&descAlignY=57&descSize=18" />
 
 <p align="center">
   <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=620&lines=Full-stack+web+developer;Next.js+%C2%B7+TypeScript+%C2%B7+PostgreSQL;Software+Engineering+graduate+(Jan+2027);Open+to+junior+full-stack+roles" />
