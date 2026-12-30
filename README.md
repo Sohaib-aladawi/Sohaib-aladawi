@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/sohaib-aladawi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/sohaib-aladawi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjk0OCAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" /></a>
   <a href="mailto:sohaib.aladawi@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://aladawipottery.com"><img alt="Live project" src="https://img.shields.io/badge/Live_project-aladawipottery.com-B45309?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://drive.google.com/file/d/14YXKZWxmCPbQvclDvYoWJj7U9mFkEHb_/view?usp=sharing"><img alt="Resume" src="https://img.shields.io/badge/Resume-PDF-16A34A?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
@@ -69,7 +69,7 @@ const sohaib = {
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Mohad009/deenseek">
-        <img width="100%" alt="DeenSeek" src="https://capsule-render.vercel.app/api?type=rect&color=0:064e3b,100:10b981&height=480&text=DeenSeek&fontSize=80&fontColor=ffffff&fontAlignY=44&desc=Search%20Islamic%20Q%26A%20by%20meaning&descSize=30&descAlignY=62" />
+        <img width="100%" alt="DeenSeek" src="https://capsule-render.vercel.app/api?type=rect&color=0:064e3b,100:10b981&height=480&text=DeenSeek&fontSize=80&fontColor=ffffff&fontAlignY=44&desc=Islamic%20Q%20and%20A%20search%20by%20meaning&descSize=30&descAlignY=62" />
       </a>
       <h3>🔎 DeenSeek</h3>
       Graduation project: an Arabic search engine for Islamic questions and answers that finds results by meaning, not only by keywords.
